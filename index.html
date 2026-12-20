@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lazy Gainz test version</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#e8ebed,#0d1012);--card:light-dark(#fff,#171b1e);--ink:light-dark(#15191c,#f2f4f5);--soft:light-dark(#59636a,#9da8ae);--ok:light-dark(#1f8049,#3bab69)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Archivo,"Segoe UI",Arial,sans-serif}
+main{max-width:520px;margin:auto;padding:24px 16px 48px;display:grid;gap:14px}
+.top{display:flex;gap:16px;align-items:center}.top img{width:76px;height:76px;border-radius:18px}
+h1{margin:0;font-size:30px;line-height:1.1;font-weight:800;font-stretch:122%;letter-spacing:-.03em}h2{margin:0 0 8px;font-size:18px;font-stretch:108%}p{margin:0}.s{color:var(--soft);font-size:14.5px}
+.card{background:var(--card);border-radius:16px;padding:18px}
+.get{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:700;font-size:17px;text-decoration:none;margin:14px 0 10px}
+.get:focus-visible{outline:3px solid #1d56ae;outline-offset:3px}
+#st{font-weight:650;margin-bottom:2px}#st.ok{color:var(--ok)}
+ol{margin:0;padding-left:22px;display:grid;gap:8px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><img src="icon.png" alt="" width="76" height="76"><div><h1>Lazy Gainz</h1><p class="s">Test version for Android</p></div></div>
+  <div class="card"><p id="st">Version 1.8.1</p><p class="s">20 December 2026, 1.0 MB</p><a class="get" href="lazy-gainz-1.8.1.apk" download>Download 1.8.1</a><p class="s">Already have it? This installs over the top and keeps your log.</p></div>
+  <div class="card"><h2>What’s new</h2><p>Suggested recovery time for each muscle group, 3D exercise demos you can turn around, and an optional food section.</p></div>
+  <div class="card"><h2>How to install</h2><ol><li>Tap Download, then open the file.</li><li>If Android asks, allow your browser to install apps, then go back and tap Install.</li><li>Play Protect may say it doesn’t know this app, because it isn’t on the Play Store yet. Only carry on if the person who makes Lazy Gainz sent you here.</li></ol></div>
+  <div class="card"><h2>Getting updates</h2><p>In the app, open Settings and tap Check for updates. Home also reminds you once a week.</p></div>
+  <p class="s">This is an unfinished version for invited testers, so please don’t pass the link on. Save a backup in Settings now and then.</p>
+</main>
+<script>
+const has = new URLSearchParams(location.search).get('v'), now = '1.8.1', st = document.getElementById('st');
+if (has && /^[\d.]{1,12}$/.test(has)) { if (has === now) { st.textContent = `You have the newest version, ${now}`; st.className = 'ok' } else st.textContent = `Version ${now} is ready. You have ${has}` }
+</script>
+</body>
+</html>
