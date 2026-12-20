@@ -23,14 +23,14 @@ ol{margin:0;padding-left:22px;display:grid;gap:8px}
 <body>
 <main>
   <div class="top"><img src="icon.png" alt="" width="76" height="76"><div><h1>Lazy Gainz</h1><p class="s">Test version for Android</p></div></div>
-  <div class="card"><p id="st">Version 1.9</p><p class="s">20 December 2026, 0.7 MB</p><a class="get" href="lazy-gainz-1.9.apk" download>Download 1.9</a><p class="s">Already have it? This installs over the top and keeps your log.</p></div>
-  <div class="card"><h2>What’s new</h2><p>Exercise demos rebuilt: a more lifelike person, real gym lighting, smoother movement, and Front, Side and Back views.</p></div>
+  <div class="card"><p id="st">Version 2.0</p><p class="s">20 December 2026, 0.7 MB</p><a class="get" href="lazy-gainz-2.0.apk" download>Download 2.0</a><p class="s">Already have it? This installs over the top and keeps your log.</p></div>
+  <div class="card"><h2>What’s new</h2><p>Train with mates: link phones over Bluetooth and share the same workout, timer and rests. No internet needed. Better form in the demos, with elbows tucked on the bench press.</p></div>
   <div class="card"><h2>How to install</h2><ol><li>Tap Download, then open the file.</li><li>If Android asks, allow your browser to install apps, then go back and tap Install.</li><li>Play Protect may say it doesn’t know this app, because it isn’t on the Play Store yet. Only carry on if the person who makes Lazy Gainz sent you here.</li></ol></div>
   <div class="card"><h2>Getting updates</h2><p>In the app, open Settings and tap Check for updates. Home also reminds you once a week.</p></div>
   <p class="s">This is an unfinished version for invited testers, so please don’t pass the link on. Save a backup in Settings now and then.</p>
 </main>
 <script>
-const has = new URLSearchParams(location.search).get('v'), now = '1.9', st = document.getElementById('st');
+const has = new URLSearchParams(location.search).get('v'), now = '2.0', st = document.getElementById('st');
 if (has && /^[\d.]{1,12}$/.test(has)) { if (has === now) { st.textContent = `You have the newest version, ${now}`; st.className = 'ok' } else st.textContent = `Version ${now} is ready. You have ${has}` }
 </script>
 </body>
